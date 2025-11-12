@@ -1,12 +1,40 @@
-# Awesome MRAG Agent Works
+<div align="center">
+
+# 🚀 Awesome MRAG Agent Works
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![GitHub stars](https://img.shields.io/github/stars/lorisky1214/Awesome-MRAG-Agent-Works?style=social)](https://github.com/lorisky1214/Awesome-MRAG-Agent-Works)
+[![GitHub forks](https://img.shields.io/github/forks/lorisky1214/Awesome-MRAG-Agent-Works?style=social)](https://github.com/lorisky1214/Awesome-MRAG-Agent-Works/fork)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 **English | [简体中文](README.zh.md)**
 
-> A curated collection of cutting-edge research on Multimodal Retrieval-Augmented Generation (MRAG) Agents
+*A curated collection of cutting-edge research on Multimodal Retrieval-Augmented Generation (MRAG) Agents*
 
-This repository compiles the latest top-tier conference papers, classic high-citation works, and related resources in the MRAG Agent field, helping researchers and developers quickly understand the development trajectory and latest advances in this domain.
+[Papers](#classic-high-citation-works) • [Tools](#open-source-projects--tools) • [Tutorials](#practical-tutorials) • [Datasets](#important-datasets--benchmarks) • [Contributing](#how-to-contribute)
+
+</div>
+
+---
+
+## 📈 Repository Stats
+
+```
+📚 30+ Classic & Latest Papers  |  🛠️ 40+ Open Source Projects  |  📊 15+ Datasets & Benchmarks
+💻 Hands-on Tutorials           |  📖 100+ Terminology Explained |  🌍 Multilingual Support
+```
+
+## 💡 What's Inside
+
+This repository is your **one-stop resource** for everything related to MRAG Agents:
+
+- 🎓 **Classic Papers**: Foundational works with 9,000+ citations (RAG, ReAct, CLIP, etc.)
+- 🔥 **Latest Research**: 2024-2025 papers from NeurIPS, ICLR, ACL, CVPR
+- 💻 **Practical Code**: Complete tutorials and runnable examples
+- 🛠️ **Tools & Frameworks**: LangChain, LlamaIndex, DSPy, and more
+- 📊 **Benchmarks**: BEIR, MTEB, RAGBench evaluation datasets
+- 🎓 **Learning Paths**: From beginner to advanced researcher
 
 ## 📑 Table of Contents
 
@@ -40,39 +68,69 @@ Core advantages of MRAG Agents:
 
 ## 🚀 Quick Start
 
-### For Beginners
+<table>
+<tr>
+<td width="33%" valign="top">
 
-1. **Understand the Basics** → Read [What is MRAG Agent](#what-is-mrag-agent)
-2. **Explore Classic Papers** → Start with the [RAG Original Paper](https://arxiv.org/abs/2005.11401)
-3. **Hands-on Practice** → Follow the [Basic RAG Tutorial](tutorials/01-basic-rag.md)
-4. **Deep Dive** → Check out the [Learning Path](#learning-path)
+### 👶 For Beginners
 
-### For Researchers
+**Start Learning in 4 Steps:**
 
-- 📖 [Detailed Paper List 2024-2025](docs/papers/2024-2025-papers.md)
-- 🔬 [Research Directions](#research-directions)
-- 📊 [Important Datasets & Benchmarks](#important-datasets--benchmarks)
+1. 📖 Read [What is MRAG Agent](#what-is-mrag-agent)
+2. 📚 Explore [Classic Papers](#classic-high-citation-works)
+3. 💻 Try [Basic Tutorial](tutorials/01-basic-rag.md)
+4. 🎓 Follow [Learning Path](#learning-path)
 
-### For Developers
+**Resources:**
+- [Terminology Guide](docs/terminology.md)
+- [Learning Resources](docs/learning-resources.md)
 
-- 🛠️ [Detailed Open Source Projects List](docs/tools/open-source-projects.md)
-- 💻 [Tutorials and Code Examples](#practical-tutorials)
-- 🔧 [RAG Framework Selection Guide](docs/tools/open-source-projects.md#使用建议)
+</td>
+<td width="33%" valign="top">
 
-### Related Resources
+### 🔬 For Researchers
 
-- 📚 [Learning Resources Collection](docs/learning-resources.md)
-- 📖 [Terminology (Chinese-English)](docs/terminology.md)
-- 🤝 [Contributing Guide](CONTRIBUTING.md)
+**Latest Research:**
+
+- 📄 [2024-2025 Papers](docs/papers/2024-2025-papers.md)
+- 🔥 [Top Conference Papers](#latest-advances-2024-2025)
+- 📊 [Datasets & Benchmarks](#important-datasets--benchmarks)
+- 🎯 [Research Directions](#research-directions)
+
+**Quick Links:**
+- [Survey Papers](#survey-papers)
+- [CogPlanner](https://arxiv.org/abs/2501.15470), [OmniSearch](https://arxiv.org/abs/2411.02937)
+
+</td>
+<td width="33%" valign="top">
+
+### 💻 For Developers
+
+**Build & Deploy:**
+
+- 🛠️ [Framework Comparison](docs/tools/open-source-projects.md)
+- 📦 [Code Examples](examples/)
+- 🔧 [Tool Selection Guide](docs/tools/open-source-projects.md#使用建议)
+- ⚡ [Quick Start Tutorial](#practical-tutorials)
+
+**Popular Frameworks:**
+- [LangChain](https://github.com/langchain-ai/langchain)
+- [LlamaIndex](https://github.com/run-llama/llama_index)
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🏆 Classic High-Citation Works
 
+> 💎 **Total Citations: 35,000+** across foundational papers
+
 ### RAG Foundation
 
 #### 1. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
-**📊 Citations**: 9,076 | **🏛️ Conference**: NeurIPS 2020
+**📊 Citations**: 9,076 | **🏛️ Conference**: NeurIPS 2020 | **⭐ Impact**: Foundation of RAG
 
 **Authors**: Patrick Lewis, Ethan Perez, et al. (Meta AI)
 
@@ -175,6 +233,11 @@ Core advantages of MRAG Agents:
 
 ## 🔥 Latest Advances (2024-2025)
 
+> 🆕 **Fresh from the Press**: Latest papers from top conferences
+
+<details open>
+<summary><b>⭐ Featured Papers (Click to collapse)</b></summary>
+
 ### Survey Papers
 
 #### A Survey of Multimodal Retrieval-Augmented Generation
@@ -252,6 +315,8 @@ Core advantages of MRAG Agents:
 ---
 
 For detailed paper list with author information and code repositories, see: [2024-2025 Papers Detailed List](docs/papers/2024-2025-papers.md)
+
+</details>
 
 ---
 

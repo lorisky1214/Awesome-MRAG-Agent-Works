@@ -1,12 +1,40 @@
-# Awesome MRAG Agent Works
+<div align="center">
+
+# 🚀 Awesome MRAG Agent Works
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![GitHub stars](https://img.shields.io/github/stars/lorisky1214/Awesome-MRAG-Agent-Works?style=social)](https://github.com/lorisky1214/Awesome-MRAG-Agent-Works)
+[![GitHub forks](https://img.shields.io/github/forks/lorisky1214/Awesome-MRAG-Agent-Works?style=social)](https://github.com/lorisky1214/Awesome-MRAG-Agent-Works/fork)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 **[English](README.md) | 简体中文**
 
-> 多模态检索增强生成 Agent (Multimodal Retrieval-Augmented Generation Agent) 领域的前沿研究汇总
+*多模态检索增强生成 Agent (Multimodal Retrieval-Augmented Generation Agent) 领域的前沿研究汇总*
 
-本仓库收集并整理了 MRAG Agent 领域的最新顶会顶刊论文、经典高引用工作以及相关资源，帮助研究者和开发者快速了解该领域的发展脉络和最新进展。
+[论文](#经典高引用工作-solid-works) • [工具](#开源项目与工具) • [教程](#实践教程) • [数据集](#重要数据集与基准) • [贡献](#如何贡献)
+
+</div>
+
+---
+
+## 📈 仓库统计
+
+```
+📚 30+ 篇经典与最新论文  |  🛠️ 40+ 个开源项目  |  📊 15+ 个数据集与基准
+💻 实战教程             |  📖 100+ 术语解释   |  🌍 多语言支持
+```
+
+## 💡 包含内容
+
+本仓库是 MRAG Agent 领域的 **一站式资源中心**：
+
+- 🎓 **经典论文**: 引用量 9,000+ 的奠基性工作 (RAG、ReAct、CLIP 等)
+- 🔥 **最新研究**: 2024-2025 年 NeurIPS、ICLR、ACL、CVPR 论文
+- 💻 **实用代码**: 完整教程和可运行示例
+- 🛠️ **工具框架**: LangChain、LlamaIndex、DSPy 等
+- 📊 **评估基准**: BEIR、MTEB、RAGBench 评估数据集
+- 🎓 **学习路径**: 从入门到进阶研究者
 
 ## 📑 目录
 
