@@ -9,13 +9,16 @@
 ## 📑 目录
 
 - [什么是 MRAG Agent](#什么是-mrag-agent)
+- [快速开始](#快速开始)
 - [经典高引用工作 (Solid Works)](#经典高引用工作-solid-works)
 - [最新前沿进展 (2024-2025)](#最新前沿进展-2024-2025)
 - [研究方向分类](#研究方向分类)
 - [重要数据集与基准](#重要数据集与基准)
 - [开源项目与工具](#开源项目与工具)
 - [学习路径建议](#学习路径建议)
+- [实践教程](#实践教程)
 - [相关资源](#相关资源)
+- [如何贡献](#如何贡献)
 
 ## 🎯 什么是 MRAG Agent
 
@@ -30,6 +33,35 @@ MRAG Agent 的核心优势在于：
 - ✅ 提供可验证的信息来源
 - ✅ 处理多模态复杂任务
 - ✅ 动态规划和自适应检索策略
+
+---
+
+## 🚀 快速开始
+
+### 新手入门
+
+1. **了解基础概念** → 阅读 [什么是 MRAG Agent](#什么是-mrag-agent)
+2. **查看经典论文** → 从 [RAG 原始论文](https://arxiv.org/abs/2005.11401) 开始
+3. **动手实践** → 跟随 [基础 RAG 教程](tutorials/01-basic-rag.md)
+4. **深入学习** → 查看 [学习路径建议](#学习路径建议)
+
+### 研究者
+
+- 📖 [2024-2025 年论文详细列表](docs/papers/2024-2025-papers.md)
+- 🔬 [研究方向分类](#研究方向分类)
+- 📊 [重要数据集与基准](#重要数据集与基准)
+
+### 开发者
+
+- 🛠️ [开源项目详细列表](docs/tools/open-source-projects.md)
+- 💻 [实践教程和代码示例](#实践教程)
+- 🔧 [RAG 框架选择指南](docs/tools/open-source-projects.md#使用建议)
+
+### 相关资源
+
+- 📚 [学习资源汇总](docs/learning-resources.md)
+- 📖 [术语表（中英对照）](docs/terminology.md)
+- 🤝 [贡献指南](CONTRIBUTING.md)
 
 ---
 
@@ -584,6 +616,57 @@ MRAG Agent 的核心优势在于：
 
 ---
 
+## 💻 实践教程
+
+### 入门教程
+
+#### 教程 1: 构建基础 RAG 系统
+**难度**: ⭐ 初级 | **时长**: 30 分钟
+
+从零开始构建一个简单的文档问答系统，学习 RAG 的核心概念和实现。
+
+- 📖 [教程文档](tutorials/01-basic-rag.md)
+- 💾 [完整代码](examples/basic_rag/)
+
+**你将学到**:
+- RAG 的工作原理和流程
+- 文本分块和向量化
+- 使用 LangChain 和 Chroma
+- 检索和生成的实现
+
+---
+
+### 代码示例
+
+所有示例代码都在 [`examples/`](examples/) 目录中：
+
+| 示例 | 描述 | 难度 | 技术栈 |
+|------|------|------|--------|
+| [basic_rag](examples/basic_rag/) | 基础 RAG 系统 | ⭐ 初级 | LangChain, Chroma |
+| 更多即将到来... | | | |
+
+### 运行示例
+
+```bash
+# 克隆仓库
+git clone https://github.com/lorisky1214/Awesome-MRAG-Agent-Works.git
+cd Awesome-MRAG-Agent-Works
+
+# 进入示例目录
+cd examples/basic_rag
+
+# 安装依赖
+pip install -r requirements.txt
+
+# 设置 API Key
+export OPENAI_API_KEY="your-key"
+
+# 运行示例
+python basic_rag.py
+```
+
+---
+
 ## 📚 相关资源
 
 ### 综述论文
@@ -596,9 +679,22 @@ MRAG Agent 的核心优势在于：
 
 ### GitHub 资源
 
-- [Awesome RAG Reasoning](https://github.com/DavidZWZ/Awesome-RAG-Reasoning)
-- [Awesome GraphRAG](https://github.com/DEEP-PolyU/Awesome-GraphRAG)
-- [Multimodal RAG Survey](https://github.com/llm-lab-org/Multimodal-RAG-Survey)
+#### 相关 Awesome Lists
+- [Awesome-Multimodal-Large-Language-Models](https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models) - 多模态大语言模型
+- [LLM-Agents-Papers](https://github.com/AGI-Edgerunners/LLM-Agents-Papers) - LLM Agent 论文
+- [LLMAgentPapers](https://github.com/zjunlp/LLMAgentPapers) - LLM Agent 必读论文
+- [Awesome RAG Reasoning](https://github.com/DavidZWZ/Awesome-RAG-Reasoning) - RAG 推理
+- [Awesome GraphRAG](https://github.com/DEEP-PolyU/Awesome-GraphRAG) - 基于图的 RAG
+- [Multimodal RAG Survey](https://github.com/llm-lab-org/Multimodal-RAG-Survey) - 多模态 RAG 综述
+
+#### 重要开源项目
+- [LangChain](https://github.com/langchain-ai/langchain) - 最流行的 LLM 应用框架
+- [LlamaIndex](https://github.com/run-llama/llama_index) - 数据索引和检索框架
+- [DSPy](https://github.com/stanfordnlp/dspy) - Programming, not Prompting
+- [Self-RAG](https://github.com/AkariAsai/self-rag) - 自适应检索和反思
+- [ColBERT](https://github.com/stanford-futuredata/ColBERT) - 高效神经检索
+
+更多开源项目详见: [开源项目详细列表](docs/tools/open-source-projects.md)
 
 ---
 
@@ -622,22 +718,70 @@ MRAG Agent 的核心优势在于：
 
 ---
 
-## 🤝 贡献指南
+## 🤝 如何贡献
 
-欢迎贡献！如果您发现了新的重要论文、开源项目或资源，请：
+我们热烈欢迎各种形式的贡献！无论是添加论文、改进文档，还是提出建议，你的贡献都将帮助社区成长。
 
-1. Fork 本仓库
-2. 创建您的特性分支 (`git checkout -b feature/AmazingPaper`)
-3. 提交您的更改 (`git commit -m 'Add some AmazingPaper'`)
-4. 推送到分支 (`git push origin feature/AmazingPaper`)
-5. 开启一个 Pull Request
+### 贡献方式
 
-### 贡献标准
+#### 1. 添加论文
+使用我们的 [论文添加模板](.github/ISSUE_TEMPLATE/add-paper.md) 提交 Issue，或直接创建 Pull Request。
 
-- **论文**: 必须发表在顶会/顶刊，或是高引用的 arXiv 论文
-- **项目**: 必须是活跃维护的开源项目
-- **格式**: 保持与现有条目一致的格式
-- **描述**: 提供清晰简洁的介绍和核心贡献
+**标准**:
+- ✅ 发表在顶会/顶刊（NeurIPS, ICML, ICLR, ACL, CVPR 等）
+- ✅ 或是高引用的 arXiv 论文（100+ 引用）
+- ✅ 与 MRAG Agent 领域直接相关
+- ✅ 提供完整信息（标题、作者、链接、核心贡献）
+
+#### 2. 添加资源
+发现了好用的工具、框架或数据集？使用 [资源添加模板](.github/ISSUE_TEMPLATE/add-resource.md)。
+
+**标准**:
+- ✅ 开源项目需活跃维护
+- ✅ 有完善的文档
+- ✅ 相关性强且质量高
+
+#### 3. 报告问题
+发现错误、失效链接或不准确信息？使用 [Bug 报告模板](.github/ISSUE_TEMPLATE/bug-report.md)。
+
+#### 4. 提出建议
+有改进想法？使用 [功能请求模板](.github/ISSUE_TEMPLATE/feature-request.md)。
+
+#### 5. 提问
+遇到技术问题？使用 [提问模板](.github/ISSUE_TEMPLATE/question.md)。
+
+### Pull Request 流程
+
+```bash
+# 1. Fork 并克隆仓库
+git clone https://github.com/YOUR_USERNAME/Awesome-MRAG-Agent-Works.git
+cd Awesome-MRAG-Agent-Works
+
+# 2. 创建新分支
+git checkout -b add-awesome-paper
+
+# 3. 进行修改
+# 编辑相关文件...
+
+# 4. 提交更改
+git add .
+git commit -m "Add: [Paper] Awesome MRAG Paper"
+
+# 5. 推送到你的 Fork
+git push origin add-awesome-paper
+
+# 6. 在 GitHub 上创建 Pull Request
+```
+
+### 贡献指南
+
+详细的贡献规范请查看 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+### 贡献者
+
+感谢所有为本项目做出贡献的研究者和开发者！
+
+<!-- 贡献者列表将自动生成 -->
 
 ---
 
